@@ -1,6 +1,6 @@
 from flask import Flask, request, render_template_string, redirect, url_for
 from tinydb import TinyDB
-from datetime import datetime # Nouveau : pour la date automatique
+from datetime import datetime 
 
 app = Flask(__name__)
 db = TinyDB('donne1.json') #j enregistre les donnes dans donne1.JSON
@@ -19,16 +19,16 @@ HTML_PRO = """
         }
 body { 
             font-family: sans-serif; 
-            background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
-            background-size: 400% 400%;
-            animation: moveBG 10s ease infinite;
+    background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+        background-size: 400% 400%;
+         animation: moveBG 10s ease infinite;
             display: flex; justify-content: center; align-items: center;
             min-height: 100vh; margin: 0;
         }
 .box { 
-            background: rgba(255,255,255,0.95); padding: 30px; 
+          background: rgba(255,255,255,0.95); padding: 30px; 
             border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.2);
-            width: 95%; max-width: 650px;
+          width: 95%; max-width: 650px;
      }
         input {
   width: 100%;
@@ -42,7 +42,7 @@ body {
  table { 
        width: 100%; border-collapse: collapse; margin-top: 20px; background: white; border-radius: 8px; overflow: hidden; }
  th, td {
-     border-bottom: 1px solid #eee; padding: 12px; text-align: left; font-size: 14px; }
+    border-bottom: 1px solid #eee; padding: 12px; text-align: left; font-size: 14px; }
          th {
   background: #f8f9fa;
  color: #666; 
@@ -50,8 +50,8 @@ body {
         
    .btn-delete { color: #ff4d4d; text-decoration: none; font-weight: bold; font-size: 20px; padding: 0 10px; }
    .date-text { color: #888; font-size: 12px; }
- </style>
-</head>
+  </style>
+  </head>
  
 
  
@@ -65,7 +65,7 @@ body {
  <input type="submit" value="ENREGISTRER">
         </form>
 
-        <h3>DATA RECORDED</h3>
+        <h3>DATA </h3>
         <table>
             <tr>
                 <th>Date</th>
